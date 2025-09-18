@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0c238a, #1a73e8);
+      color: #fff;
+      scroll-behavior: smooth;
+      animation: fadeIn 1s ease-in;
+    }
+
+    /* Fade-in effect */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px 50px;
+      position: relative;
+    }
+    header img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 6px solid white;
+      margin-bottom: 20px;
+      object-fit: cover;
+      animation: bounce 3s infinite;
+    }
+
+    /* Bounce animation for profile picture */
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    header h1 {
+      font-size: 3.2rem;
+      margin-bottom: 10px;
+      animation: fadeIn 1.5s ease-in;
+    }
+    header p {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+    }
+    header a {
+      background: white;
+      color: #0c238a;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    header a:hover {
+      background: #ffcc00;
+      color: black;
+      transform: scale(1.05);
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: rgba(0,0,0,0.85);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(6px);
+    }
+    nav a {
+      color: white;
+      padding: 14px 25px;
+      text-decoration: none;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+    nav a:hover {
+      background: #ffcc00;
+      color: black;
+      border-radius: 20px;
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1000px;
+      margin: auto;
+      animation: fadeIn 1s ease-in;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.95);
+      color: #333;
+      padding: 30px;
+      margin: 25px 0;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    .skills-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      list-style: none;
+      padding: 0;
+      margin-top: 15px;
+    }
+    .skills-list li {
+      background: linear-gradient(135deg, #1a73e8, #0c238a);
+      color: white;
+      text-align: center;
+      padding: 12px;
+      border-radius: 8px;
+      font-weight: bold;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .skills-list li:hover {
+      transform: scale(1.1);
+      background: linear-gradient(135deg, #ffcc00, #ff8800);
+      color: black;
+    }
+
+    footer {
+      background: rgba(0,0,0,0.9);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      letter-spacing: 1px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="ega.jpg" alt="My Photo">
+    <h1>Hello, I'm Ega</h1>
+    <p>Web Developer | Programmer | Designer</p>
+    <a href="#">Download CV</a>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <div class="card">
+      <h2>About Me</h2>
+      <p>
+        I am a student at SMK Telekomunikasi Tunas Harapan majoring in Software and Game Development. 
+        I have a strong interest in programming, databases, and the development of both desktop and web applications. 
+        My experience includes working with C# and SQL to build applications featuring CRUD operations, authentication systems, 
+        and reporting tools.
+      </p>
+      <p>
+        Beyond technical skills, I am disciplined, a fast learner, and adaptable when facing new challenges. 
+        I am comfortable working independently but also thrive in team environments where collaboration is essential. 
+        My goal is to continuously improve my technical expertise while contributing to meaningful solutions in technology.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="card">
+      <h2>My Projects</h2>
+      <ul>
+        <li>Food Store Website</li>
+        <li>Unit Converter Landing Page</li>
+        <li>Credit Calculator</li>
+        <li>Biodata Management System</li>
+        <li>Food E-Commerce</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="card">
+      <h2>My Skills</h2>
+      <ul class="skills-list">
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>PHP</li>
+        <li>C#</li>
+        <li>SQL / MySQL</li>
+        <li>Database Design</li>
+        <li>CRUD Applications</li>
+        <li>Team Collaboration</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card">
+      <h2>Contact</h2>
+      <p><strong>Phone:</strong> 082325202959</p>
+      <p><strong>Email:</strong> ega12@gmail.com</p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/username" target="_blank">github.com/username</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Ega - All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
